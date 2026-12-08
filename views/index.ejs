@@ -500,7 +500,7 @@
                                     target="_blank">
 
                                     <img
-                                        src="<%= project.image.startsWith('/') ? project.image : '/images/projects/' + project.image %>"
+                                        src="<%= project.image.startsWith('/') || project.image.startsWith('http') ? project.image: '/images/projects/' + project.image %>"
                                         class="card-img-top"
                                         alt="<%= project.title %>"
                                         style="height:220px; object-fit:cover;">
